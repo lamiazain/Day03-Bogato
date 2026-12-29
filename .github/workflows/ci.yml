@@ -14,8 +14,6 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
-    env:
-      LOG_DIR: ${{ runner.temp }}/app-logs
 
     steps:
       - name: Check out source
@@ -35,6 +33,8 @@ jobs:
 
       - name: Test backend
         working-directory: backend
+        env:
+          LOG_DIR: ${{ runner.temp }}/app-logs
         run: python -m pytest -v
 
       - name: Set up Node
