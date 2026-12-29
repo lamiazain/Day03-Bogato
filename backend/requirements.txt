@@ -1,0 +1,10 @@
+# RUNTIME dependencies only — this is the single requirements file that the
+# application needs to run, and the only one that belongs in the Docker image.
+# Pinned (exact ==) so every build installs the same versions (reproducible).
+#
+# Test/lint tools (pytest, flake8, black) are NOT listed here on purpose: they
+# are installed on demand in your CI job, never baked into the runtime image.
+# See the README ("Files that must NOT go in the Docker image").
+Flask==3.0.3
+psycopg2-binary==2.9.10
+gunicorn==22.0.0

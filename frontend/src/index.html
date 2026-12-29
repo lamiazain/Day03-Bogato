@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DevOps Lab — Visitor Counter</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="card">
+      <h1>3-Tier Demo</h1>
+      <p class="sub">frontend (nginx) → backend (Flask) → database (PostgreSQL)</p>
+
+      <div class="counter">
+        <span id="count">—</span>
+        <span class="label">visits</span>
+      </div>
+
+      <button id="visit">Record a visit</button>
+      <p id="status" class="status"></p>
+    </main>
+
+    <!-- Bundled by esbuild in the Docker build stage -> ./main.js -->
+    <script src="./main.js"></script>
+  </body>
+</html>
